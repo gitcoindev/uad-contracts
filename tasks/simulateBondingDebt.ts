@@ -16,7 +16,12 @@ import { BondingV2 } from "../artifacts/types/BondingV2";
 import { ERC20Ubiquity } from "../artifacts/types/ERC20Ubiquity";
 import { UbiquityAlgorithmicDollarManager } from "../artifacts/types/UbiquityAlgorithmicDollarManager";
 
-const lastBlock = 19810615;
+// Updated for Final Pre-Seed/Seed Investor Debt UBQ payout
+// Bonds expired in June 2025 (Bond 6 @ block 22676978)
+// This block number is set to capture the final debt state after all bonds expired
+// Block 24000000 ≈ estimated Oct/Nov 2025 (well after all bond expiry dates)
+// @see https://github.com/ubiquity/ubiquity-dollar/issues/937
+const lastBlock = 24000000;
 
 const toClaim = [
   "0x89eae71b865a2a39cba62060ab1b40bbffae5b0d",
